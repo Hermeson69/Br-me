@@ -1,0 +1,66 @@
+import { useCallback, useRef, useState } from "react";
+import { Menu } from "lucide-react";
+import { Link } from "react-router-dom";
+import Logo from "@/shared/components/logo";
+import { NAV_ITEMS } from "@/shared/data/site";
+import { useBackdropTheme } from "@/shared/utils/useBackdropTheme";
+import { getLenis } from "@/shared/utils/useLenis";
+import MobileMenu from "./mobileMenu";
+
+const Header = () => {
+  const ref = useRef<HTMLElement>(null);
+  const { theme, overFooter } = useBackdropTheme(ref);
+  const [isOpen, setIsOpen] = useState(false);
+  const handleClosed = useCallback(() => setIsOpen(false), []);
+
+  return (
+    <header
+      ref={ref}
+      data-theme={theme}
+      className="pointer-events-none fixed inset-x-0 top-0 z-50 grid grid-cols-[1fr_auto] items-center text-foreground transition-colors duration-300 px-5 py-5 md:grid-cols-[34%_1fr] md:gap-8 md:px-7 md:py-6"
+    >
+      <Link
+        to="/"
+        onClick={() => getLenis()?.scrollTo(0)}
+        // O rodapé tem o próprio logo; aqui ele cobriria os links no celular.
+        className={`pointer-events-auto justify-self-start transition-[opacity,visibility] duration-300 ${
+          overFooter ? "invisible opacity-0" : ""
+        }`}
+      >
+        <Logo className="w-28 md:w-32" />
+      </Link>
+
+      <nav aria-label="Principal" className="hidden md:block">
+        <ul className="pointer-events-auto flex w-fit items-center gap-1 font-medium">
+          {NAV_ITEMS.map((item) => (
+            <li key={item.href}>
+              <a href={item.href} className="group relative block px-2 py-1.5">
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-0 origin-left scale-x-0 bg-foreground/15 transition-transform duration-300 ease-[cubic-bezier(.76,0,.24,1)] group-hover:scale-x-100"
+                />
+                <span className="relative whitespace-nowrap">{item.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div className="pointer-events-auto md:hidden">
+        <button
+          type="button"
+          onClick={() => setIsOpen(true)}
+          aria-label="Abrir menu"
+          aria-haspopup="dialog"
+          className="-mr-2.5 grid size-11 cursor-pointer place-items-center"
+        >
+          <Menu size={26} strokeWidth={1.5} />
+        </button>
+      </div>
+
+      {isOpen && <MobileMenu onClosed={handleClosed} />}
+    </header>
+  );
+};
+
+export default Header;
