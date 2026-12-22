@@ -63,7 +63,7 @@ const MobileMenu = ({ onClosed }: { onClosed: () => void }) => {
     >
       <div className="flex min-h-full flex-col px-5 pt-5 pb-8">
         <div className="flex items-center justify-between">
-          <Logo className="w-28" />
+          <Logo className="w-20" />
           <button
             type="button"
             onClick={close}

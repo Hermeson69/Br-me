@@ -27,7 +27,7 @@ const Header = () => {
           overFooter ? "invisible opacity-0" : ""
         }`}
       >
-        <Logo className="w-28 md:w-32" />
+        <Logo className="w-20 md:w-24" />
       </Link>
 
       <nav aria-label="Principal" className="hidden md:block">
