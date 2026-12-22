@@ -10,7 +10,7 @@ const Placeholder = ({ id, title, theme }: PlaceholderProps) => (
     data-theme={theme}
     className="flex min-h-dvh items-end bg-background px-5 pb-10 text-foreground md:px-7"
   >
-    <h2 className="text-6xl font-medium tracking-[-0.03em] md:text-9xl">{title}</h2>
+    <h2 className="text-hero">{title}</h2>
   </section>
 );
 

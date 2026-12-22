@@ -31,7 +31,7 @@ const Footer = () => {
 
       <nav aria-label="Rodapé">
         <Label>Navegação</Label>
-        <ul className="mt-3 text-5xl font-semibold tracking-[-0.03em] md:text-[2.75rem] xl:text-[3.25rem]">
+        <ul className="mt-3 font-display text-5xl font-bold tracking-[-0.03em] md:text-[2.75rem] xl:text-[3.25rem]">
           {[...NAV_ITEMS, WAITLIST].map((item) => (
             <li key={item.href} className="-mt-[0.15em]">
               <a

@@ -5,7 +5,7 @@ const NotFound = () => {
   return (
     <Layout>
       <section className="flex min-h-dvh flex-col justify-end px-5 pb-10 md:px-7">
-        <h1 className="max-w-[12ch] text-5xl font-medium tracking-[-0.03em] md:text-8xl">
+        <h1 className="max-w-[12ch]">
           Página não encontrada
         </h1>
         <Link to="/" className="mt-6 w-fit py-2 text-lg font-medium underline underline-offset-4">

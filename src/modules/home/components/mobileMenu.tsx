@@ -79,7 +79,7 @@ const MobileMenu = ({ onClosed }: { onClosed: () => void }) => {
             <li key={item.href} data-menu-item>
               <a
                 href={item.href}
-                className="block py-1 text-5xl font-medium tracking-[-0.03em]"
+                className="block py-1 font-display text-5xl font-bold tracking-[-0.03em]"
               >
                 {item.label}
               </a>

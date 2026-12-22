@@ -4,7 +4,7 @@ const Logo = ({ className = "" }: { className?: string }) => (
     viewBox="0 32 566 168"
     role="img"
     aria-label="Brûme"
-    className={`block h-auto text-logo transition-colors duration-300 ${className}`}
+    className={`block h-auto text-foreground transition-colors duration-300 ${className}`}
   >
     <g fill="none" stroke="currentColor" strokeWidth="22" strokeLinecap="round" strokeLinejoin="round">
     <path d="M11 43V150"/>
@@ -12,7 +12,7 @@ const Logo = ({ className = "" }: { className?: string }) => (
     <path d="M124 189V144A33 33 0 0 1 157 111"/>
     </g>
     <g transform="translate(180)">
-    <path d="M16 146Q31 138 46 146T84 146V150A34 34 0 0 1 16 150Z" className="fill-brand"/>
+    <path d="M16 146Q31 138 46 146T84 146V150A34 34 0 0 1 16 150Z" className="fill-primary"/>
     <g fill="none" stroke="currentColor" strokeWidth="22" strokeLinecap="round" strokeLinejoin="round">
     <path d="M11 111V150A39 39 0 0 0 89 150V111"/>
     <path d="M3 73C23 73 27 43 50 43S77 73 97 73"/>

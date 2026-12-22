@@ -2,18 +2,15 @@ import type { ComponentProps } from "react";
 import { ArrowRight } from "lucide-react";
 
 const ARROW =
-  "col-start-1 row-start-1 transition-transform duration-300 ease-[cubic-bezier(.76,0,.24,1)]";
+  "col-start-1 row-start-1 transition-transform duration-(--dur) ease-(--ease)";
 
-/** Botão de chamada: bloco sólido com a seta em um quadrado à direita. */
+/** Botão de chamada: a base .btn com a seta em um círculo à direita. */
 const CtaLink = ({ className = "", children, ...props }: ComponentProps<"a">) => (
-  <a
-    className={`group inline-flex min-h-11 items-center gap-4 bg-foreground py-1.5 pr-1.5 pl-4 text-sm font-semibold whitespace-nowrap text-background transition-colors duration-300 ${className}`}
-    {...props}
-  >
+  <a className={`btn group gap-4 pr-2 whitespace-nowrap ${className}`} {...props}>
     {children}
     <span
       aria-hidden="true"
-      className="grid size-8 place-items-center overflow-hidden bg-background text-foreground transition-colors duration-300"
+      className="grid size-8 place-items-center overflow-hidden rounded-full bg-on-primary text-primary"
     >
       <ArrowRight size={16} className={`${ARROW} group-hover:translate-x-8`} />
       <ArrowRight size={16} className={`${ARROW} -translate-x-8 group-hover:translate-x-0`} />
