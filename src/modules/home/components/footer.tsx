@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import footerImg from "@/assets/imgs/footer.webp";
 import Logo from "@/shared/components/logo";
+import RollText from "@/shared/components/ui/rollText";
 import { EMAIL, EXTERNAL_LINKS, NAV_ITEMS, WAITLIST } from "@/shared/data/site";
 import { getLenis } from "@/shared/utils/useLenis";
 
@@ -29,14 +30,14 @@ const Footer = () => {
 
       <nav aria-label="Rodapé">
         <Label>Navegação</Label>
-        <ul className="group/list mt-3 text-5xl font-semibold tracking-[-0.03em] md:text-[2.75rem] xl:text-[3.25rem]">
+        <ul className="mt-3 text-5xl font-semibold tracking-[-0.03em] md:text-[2.75rem] xl:text-[3.25rem]">
           {[...NAV_ITEMS, WAITLIST].map((item) => (
             <li key={item.href}>
               <a
                 href={item.href}
-                className="block w-fit py-1 leading-[1.1] transition-colors duration-200 group-hover/list:text-foreground/35 hover:text-foreground!"
+                className="group block w-fit"
               >
-                {item.label}
+                <RollText>{item.label}</RollText>
               </a>
             </li>
           ))}
@@ -57,9 +58,9 @@ const Footer = () => {
             <li>
               <a
                 href={`mailto:${EMAIL}`}
-                className="inline-block py-1 underline-offset-4 hover:underline"
+                className="group block w-fit py-1"
               >
-                {EMAIL}
+                <RollText>{EMAIL}</RollText>
               </a>
             </li>
             {EXTERNAL_LINKS.map((link) => (
@@ -68,9 +69,9 @@ const Footer = () => {
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-block py-1 underline-offset-4 hover:underline"
+                  className="group block w-fit py-1"
                 >
-                  {link.label}
+                  <RollText>{link.label}</RollText>
                 </a>
               </li>
             ))}
@@ -82,9 +83,10 @@ const Footer = () => {
           <button
             type="button"
             onClick={() => getLenis()?.scrollTo(0)}
-            className="cursor-pointer py-2 underline-offset-4 hover:underline"
+            className="group flex cursor-pointer items-center gap-1 py-2"
           >
-            Voltar ao topo <span aria-hidden="true">↑</span>
+            <RollText>Voltar ao topo</RollText>
+            <span aria-hidden="true">↑</span>
           </button>
         </div>
       </div>
