@@ -1,20 +1,7 @@
 @import "tailwindcss";
+@import "./brume-sans.css";
 
-/* Uma família só: font-medium usa a Medium, font-semibold e font-bold usam a Bold. */
-@font-face {
-  font-family: "KHTeka";
-  src: url("/fonts/KHTeka-Medium.woff2") format("woff2");
-  font-weight: 100 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "KHTeka";
-  src: url("/fonts/KHTekaSite-Bold.ttf") format("truetype");
-  font-weight: 600 900;
-  font-display: swap;
-}
-
+/* Brume Sans tem dois pesos: até font-medium usa a Regular, de font-semibold em diante a Bold. */
 
 /* Tema escuro */
 [data-theme="dark"] {
@@ -43,7 +30,7 @@
 }
 
 @theme inline {
-  --font-sans: "KHTeka", sans-serif;
+  --font-sans: "Brume Sans", sans-serif;
   --color-brand: var(--brand);
   --color-logo: var(--logo);
   --color-background: var(--background);

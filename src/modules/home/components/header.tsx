@@ -31,7 +31,7 @@ const Header = () => {
       </Link>
 
       <nav aria-label="Principal" className="hidden md:block">
-        <ul className="pointer-events-auto flex w-fit items-center gap-1 font-medium">
+        <ul className="pointer-events-auto flex w-fit items-center gap-1 font-semibold">
           {NAV_ITEMS.map((item) => (
             <li key={item.href}>
               <a href={item.href} className="group relative block px-2 py-1.5">

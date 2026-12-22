@@ -3,10 +3,11 @@ const LAYER =
 
 /**
  * Texto que desce e dá lugar a uma cópia vinda de cima.
+ * A altura de linha 1.5 cabe a Brume Sans inteira; menor que isso corta a cedilha.
  * O link ou botão em volta precisa da classe `group`.
  */
 const RollText = ({ children }: { children: string }) => (
-  <span className="relative block overflow-hidden leading-[1.3]">
+  <span className="relative block overflow-hidden leading-[1.5]">
     <span
       className={`${LAYER} motion-safe:group-hover:translate-y-full motion-safe:group-focus-visible:translate-y-full`}
     >

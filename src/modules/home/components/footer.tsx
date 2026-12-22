@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { ArrowUp } from "lucide-react";
 import footerImg from "@/assets/imgs/footer.webp";
 import Logo from "@/shared/components/logo";
 import RollText from "@/shared/components/ui/rollText";
@@ -32,7 +33,7 @@ const Footer = () => {
         <Label>Navegação</Label>
         <ul className="mt-3 text-5xl font-semibold tracking-[-0.03em] md:text-[2.75rem] xl:text-[3.25rem]">
           {[...NAV_ITEMS, WAITLIST].map((item) => (
-            <li key={item.href}>
+            <li key={item.href} className="-mt-[0.15em]">
               <a
                 href={item.href}
                 className="group block w-fit"
@@ -58,7 +59,7 @@ const Footer = () => {
             <li>
               <a
                 href={`mailto:${EMAIL}`}
-                className="group block w-fit py-1"
+                className="group block w-fit py-0.5"
               >
                 <RollText>{EMAIL}</RollText>
               </a>
@@ -69,7 +70,7 @@ const Footer = () => {
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="group block w-fit py-1"
+                  className="group block w-fit py-0.5"
                 >
                   <RollText>{link.label}</RollText>
                 </a>
@@ -86,7 +87,7 @@ const Footer = () => {
             className="group flex cursor-pointer items-center gap-1 py-2"
           >
             <RollText>Voltar ao topo</RollText>
-            <span aria-hidden="true">↑</span>
+            <ArrowUp size={16} aria-hidden="true" />
           </button>
         </div>
       </div>
