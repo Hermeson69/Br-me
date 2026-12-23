@@ -1,13 +1,13 @@
 import Layout from "@/layout/base";
-import type { Theme } from "@/shared/utils/useBackdropTheme";
+import Hero from "@/modules/home/components/hero";
+import StackSection from "@/shared/components/stackSection";
 
-type PlaceholderProps = { id: string; title: string; theme: Theme };
+type PlaceholderProps = { id: string; title: string };
 
-// Provisório: só marca o lugar de cada seção para testar a navegação e o header.
-const Placeholder = ({ id, title, theme }: PlaceholderProps) => (
+const Placeholder = ({ id, title }: PlaceholderProps) => (
   <section
     id={id}
-    data-theme={theme}
+    data-theme="light"
     className="flex min-h-dvh items-end bg-background px-5 pb-10 text-foreground md:px-7"
   >
     <h2 className="text-hero">{title}</h2>
@@ -18,11 +18,14 @@ const Home = () => {
   return (
     <Layout>
       <h1 className="sr-only">Brûme</h1>
-      <Placeholder id="marca" title="A Marca" theme="dark" />
-      <Placeholder id="colecao" title="Coleção" theme="light" />
-      <Placeholder id="criacao" title="Criação" theme="dark" />
-      <Placeholder id="galeria" title="Galeria" theme="light" />
-      <Placeholder id="lista" title="Lista" theme="dark" />
+      <Hero />
+      <StackSection id="marca" className="flex items-end px-5 pb-10 md:px-7">
+        <h2 className="text-hero">A Marca</h2>
+      </StackSection>
+      <Placeholder id="colecao" title="Coleção" />
+      <Placeholder id="criacao" title="Criação" />
+      <Placeholder id="galeria" title="Galeria" />
+      <Placeholder id="lista" title="Lista" />
     </Layout>
   );
 };
