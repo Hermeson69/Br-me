@@ -1,5 +1,6 @@
 import { Suspense, lazy } from "react";
 import { Route, Routes } from "react-router-dom";
+import ThemeProvider from "@/shared/providers/themeProvider";
 import { useLenis } from "@/shared/utils/useLenis";
 
 const Home = lazy(() => import("./modules/home/pages"));
@@ -9,12 +10,14 @@ function App() {
   useLenis();
 
   return (
-    <Suspense fallback={null}>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
-    </Suspense>
+    <ThemeProvider>
+      <Suspense fallback={null}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
+    </ThemeProvider>
   );
 }
 
