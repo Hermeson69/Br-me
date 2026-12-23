@@ -3,7 +3,7 @@ const LAYER =
 
 /**
  * Texto que desce e dá lugar a uma cópia vinda de cima.
- * A altura de linha 1.5 cabe a Brume Sans inteira; menor que isso corta a cedilha.
+ * A altura de linha 1.5 cabe a Brume Grotesk inteira; menor que isso corta a cedilha.
  * O link ou botão em volta precisa da classe `group`.
  */
 const RollText = ({ children }: { children: string }) => (

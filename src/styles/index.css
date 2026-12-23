@@ -1,9 +1,9 @@
 @import "tailwindcss";
-@import "@fontsource-variable/hanken-grotesk";
-@import "./brume-sans.css";
+@import "./brume-grotesk.css";
 
 /* 1. Paleta: não use direto nos componentes */
 :root {
+  --branco: #ffffff;
   --leite: #fff6f0;
   --nevoa-100: #f7e6e4;
   --nevoa-200: #ecd2d3; /* marca */
@@ -18,11 +18,11 @@
   --acafrao-500: #dd9a14;
 }
 
-/* 2. Tema claro: névoa da manhã */
+/* 2. Tema claro: fundo branco */
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --bg: var(--nevoa-200);
+  --bg: var(--branco);
   --surface: var(--leite);
   --surface-2: var(--nevoa-100);
   --text: var(--ameixa-800);
@@ -67,8 +67,8 @@
 
 /* Substitui a escala do Tailwind: text-sm, text-hero, rounded-lg, font-display... */
 @theme static {
-  --font-display: "Brume Sans", system-ui, sans-serif;
-  --font-body: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --font-display: "Brume Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Brume Grotesk", "Helvetica Neue", Arial, sans-serif;
   --font-sans: var(--font-body);
   --text-sm: 0.9375rem;
   --text-base: 1.0625rem;
@@ -108,6 +108,7 @@
     background: var(--bg);
     color: var(--text);
     font: 400 var(--text-base) / 1.55 var(--font-body);
+    letter-spacing: 0.005em;
   }
 
   h1,
@@ -115,8 +116,14 @@
   h3 {
     font-family: var(--font-display);
     font-weight: 700;
-    line-height: 1.1;
+    letter-spacing: -0.045em;
+    line-height: 1;
     text-wrap: balance;
+  }
+
+  nav {
+    font-weight: 500;
+    letter-spacing: -0.01em;
   }
 
   h1 {
@@ -157,7 +164,8 @@
     border-radius: var(--radius-full);
     background: var(--primary);
     color: var(--on-primary);
-    font: 700 1rem/1 var(--font-display);
+    font: 500 1rem/1 var(--font-display);
+    letter-spacing: -0.01em;
     text-decoration: none;
     cursor: pointer;
     transition: background var(--dur) var(--ease);
