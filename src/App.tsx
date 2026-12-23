@@ -1,5 +1,6 @@
 import { Suspense, lazy } from "react";
 import { Route, Routes } from "react-router-dom";
+import LoadingScreen from "@/shared/components/loadingScreen";
 import ThemeProvider from "@/shared/providers/themeProvider";
 import { useLenis } from "@/shared/utils/useLenis";
 
@@ -11,6 +12,7 @@ function App() {
 
   return (
     <ThemeProvider>
+      <LoadingScreen />
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Home />} />

@@ -18,7 +18,7 @@ export function useBackdropTheme(ref: RefObject<HTMLElement | null>) {
       const { top, height } = element.getBoundingClientRect();
       const behind = document
         .elementsFromPoint(window.innerWidth / 2, top + height / 2)
-        .find((node) => !element.contains(node));
+        .find((node) => !element.contains(node) && !node.closest("[data-overlay]"));
       const section = behind?.closest<HTMLElement>("[data-theme]");
       if (!section) return;
       setTheme(section.dataset.theme as Theme);

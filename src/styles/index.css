@@ -23,6 +23,7 @@
 [data-theme="light"] {
   color-scheme: light;
   --bg: var(--branco);
+  --curtain: var(--branco);
   --surface: var(--leite);
   --surface-2: var(--nevoa-100);
   --text: var(--ameixa-800);
@@ -45,6 +46,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --bg: var(--ameixa-900);
+  --curtain: #000000;
   --surface: var(--ameixa-800);
   --surface-2: var(--ameixa-700);
   --text: var(--leite);
@@ -87,6 +89,7 @@
 /* Cores do tema como classes: bg-background, text-muted, border-border... */
 @theme inline {
   --color-background: var(--bg);
+  --color-curtain: var(--curtain);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
   --color-foreground: var(--text);
