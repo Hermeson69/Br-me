@@ -1,11 +1,13 @@
 import { Suspense, lazy } from "react";
 import { Route, Routes } from "react-router-dom";
 import LoadingScreen from "@/shared/components/loadingScreen";
+import RouteTransition from "@/shared/components/routeTransition";
+import { HOME, NOT_FOUND } from "@/shared/data/routes";
 import ThemeProvider from "@/shared/providers/themeProvider";
 import { useLenis } from "@/shared/utils/useLenis";
 
-const Home = lazy(() => import("./modules/home/pages"));
-const NotFound = lazy(() => import("./modules/not-found/pages"));
+const Home = lazy(HOME.load);
+const NotFound = lazy(NOT_FOUND.load);
 
 function App() {
   useLenis();
@@ -13,6 +15,7 @@ function App() {
   return (
     <ThemeProvider>
       <LoadingScreen />
+      <RouteTransition />
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Home />} />
