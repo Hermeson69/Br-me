@@ -60,6 +60,7 @@
 /* 1. Paleta: não use direto nos componentes */
 :root {
   --branco: #ffffff;
+  --preto: #000000;
   --leite: #fff6f0;
   --nevoa-100: #f7e6e4;
   --nevoa-200: #ecd2d3; /* marca */
@@ -69,9 +70,6 @@
   --ameixa-700: #4c2030;
   --ameixa-800: #32121f; /* marca */
   --ameixa-900: #1f0a13;
-  --acafrao-300: #ffc94f;
-  --acafrao-400: #f4b52e; /* marca */
-  --acafrao-500: #dd9a14;
 }
 
 /* 2. Tema claro: fundo branco */
@@ -86,10 +84,10 @@
   --text-muted: var(--ameixa-600);
   --border: var(--nevoa-300);
   --border-strong: #855463;
-  --primary: var(--acafrao-400);
-  --primary-hover: var(--acafrao-300);
-  --primary-active: var(--acafrao-500);
-  --on-primary: var(--ameixa-800);
+  --primary: var(--preto);
+  --primary-hover: #2b2b2b;
+  --primary-active: #444444;
+  --on-primary: var(--branco);
   --inverse: var(--ameixa-800);
   --on-inverse: var(--leite);
   --focus: var(--ameixa-800);
@@ -111,7 +109,11 @@
   --border-strong: var(--nevoa-500);
   --inverse: var(--nevoa-200);
   --on-inverse: var(--ameixa-800);
-  --focus: var(--acafrao-400);
+  --primary: var(--branco);
+  --primary-hover: #e5e5e5;
+  --primary-active: #cccccc;
+  --on-primary: var(--preto);
+  --focus: var(--branco);
   --danger: #ff9d97;
   --success: #a9cf9a;
   --shadow: 0 12px 32px rgb(0 0 0 / 0.4);
@@ -159,6 +161,8 @@
   --color-border: var(--border);
   --color-border-strong: var(--border-strong);
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
   --color-on-primary: var(--on-primary);
   --color-inverse: var(--inverse);
   --color-on-inverse: var(--on-inverse);
