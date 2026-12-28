@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { ArrowUp } from "lucide-react";
+import lineArt from "@/assets/imgs/brume-linha.svg";
 import footerImg from "@/assets/imgs/footer.webp";
 import Logo from "@/shared/components/logo";
 import RollText from "@/shared/components/ui/rollText";
@@ -78,6 +79,16 @@ const Footer = () => {
             ))}
           </ul>
         </div>
+
+        {/* O traço tem 5% de margem dentro do SVG; os 110% o alinham com o texto. */}
+        <img
+          src={lineArt}
+          alt="Uma linha vira horizonte, o sol cai nela e a transforma em xícara de café"
+          width={800}
+          height={480}
+          loading="lazy"
+          className="-mx-[5%] h-auto w-[110%] max-w-none"
+        />
 
         <div className="mt-auto flex items-center justify-between gap-6 text-sm font-medium">
           <p className="text-muted">© 2026 Brûme</p>
