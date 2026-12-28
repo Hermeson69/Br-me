@@ -1,8 +1,36 @@
 import { useRef } from "react";
 import { gsap, SplitText, useGSAP } from "@/shared/utils/useLenis";
 import breand from "@/assets/imgs/inter_2.webp";
+import cherries from "@/assets/imgs/florada/brume-botanica-carregado.webp";
+import blossom from "@/assets/imgs/florada/brume-botanica-florada.webp";
+
+const BRANCH = "pointer-events-none absolute h-auto w-(--w) max-w-none";
+
 export const Breand = () => {
+  const sectionRef = useRef<HTMLElement>(null);
   const headerRef = useRef<HTMLDivElement>(null);
+
+  useGSAP(
+    () => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const distance = () => (window.innerWidth < 768 ? 40 : 200);
+
+      gsap
+        .timeline({
+          defaults: { ease: "none" },
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: true,
+            invalidateOnRefresh: true,
+          },
+        })
+        .to("[data-branch=right]", { y: distance }, 0)
+        .to("[data-branch=left]", { y: () => -distance() }, 0);
+    },
+    { scope: sectionRef },
+  );
 
   useGSAP((_, contextSafe) => {
     const header = headerRef.current;
@@ -44,9 +72,28 @@ export const Breand = () => {
 
   return (
     <section
+      ref={sectionRef}
       id="breand"
-      className="min-h-dvh flex w-full px-5 pb-16 md:px-0"
+      className="relative min-h-dvh flex w-full px-5 pb-16 md:px-0"
     >
+      <img
+        data-branch="left"
+        src={cherries}
+        alt=""
+        width={1032}
+        height={1500}
+        loading="lazy"
+        className={`${BRANCH} [--w:8rem] top-36 left-[calc(var(--w)*-0.1)] md:[--w:min(50vw-16rem,18.75rem)] md:top-auto md:bottom-[8%] md:left-[calc(var(--w)*-0.1-1.75rem)]`}
+      />
+      <img
+        data-branch="right"
+        src={blossom}
+        alt=""
+        width={778}
+        height={1500}
+        loading="lazy"
+        className={`${BRANCH} [--w:6rem] right-[calc(var(--w)*-0.07)] bottom-10 -rotate-15 max-md:-z-10 md:[--w:min(42vw-13.5rem,15.75rem)] md:top-[36%] md:right-[calc(var(--w)*-0.07-1.75rem)] md:bottom-auto`}
+      />
       <div className="breand__container flex w-full flex-col">
         <div
           ref={headerRef}
