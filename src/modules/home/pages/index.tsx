@@ -2,6 +2,7 @@ import Layout from "@/layout/base";
 import Hero from "@/modules/home/components/hero";
 import StackSection from "@/shared/components/stackSection";
 import { Breand } from "../components/breand";
+import { Collection } from "../components/collection";
 
 type PlaceholderProps = { id: string; title: string };
 
@@ -23,7 +24,7 @@ const Home = () => {
       <StackSection id="marca" className=" pt-28 md:px-7">
         <Breand />
       </StackSection>
-      <Placeholder id="colecao" title="Coleção" />
+      <Collection />
       <Placeholder id="criacao" title="Criação" />
       <Placeholder id="galeria" title="Galeria" />
     </Layout>
