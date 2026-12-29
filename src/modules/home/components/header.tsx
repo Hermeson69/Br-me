@@ -1,21 +1,43 @@
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Menu } from "lucide-react";
 import { Link } from "react-router-dom";
 import Logo from "@/shared/components/logo";
 import { NAV_ITEMS } from "@/shared/data/site";
 import { useBackdropTheme } from "@/shared/utils/useBackdropTheme";
-import { getLenis } from "@/shared/utils/useLenis";
+import { getLenis, gsap } from "@/shared/utils/useLenis";
 import MobileMenu from "./mobileMenu";
+import { useWindowScroll } from "react-use";
 
 const Header = () => {
-  const ref = useRef<HTMLElement>(null);
-  const { theme, overFooter } = useBackdropTheme(ref);
+  const lastScrollYRef = useRef(0);
+  const navContainerRef = useRef<HTMLDivElement | null>(null);
+  const { theme, overFooter } = useBackdropTheme(navContainerRef);
   const [isOpen, setIsOpen] = useState(false);
   const handleClosed = useCallback(() => setIsOpen(false), []);
 
+  const { y: currentScrollY } = useWindowScroll();
+
+  useEffect(() => {
+    const navConfig = navContainerRef.current;
+    const lastScrollY = lastScrollYRef.current;
+
+    if (currentScrollY === 0) {
+      navConfig?.classList.remove("floating-nav");
+      gsap.to(navConfig, { y: 0, opacity: 1, duration: 0.2 });
+    } else if (currentScrollY > lastScrollY) {
+      navConfig?.classList.add("floating-nav");
+      gsap.to(navConfig, { y: -100, opacity: 0, duration: 0.2 });
+    } else if (currentScrollY < lastScrollY) {
+      navConfig?.classList.add("floating-nav");
+      gsap.to(navConfig, { y: 0, opacity: 1, duration: 0.2 });
+    }
+
+    lastScrollYRef.current = currentScrollY;
+  }, [currentScrollY]);
+
   return (
     <header
-      ref={ref}
+      ref={navContainerRef}
       data-theme={theme}
       className="pointer-events-none fixed inset-x-0 top-0 z-50 grid grid-cols-[1fr_auto] items-center text-foreground transition-colors duration-300 px-5 py-5 md:grid-cols-[34%_1fr] md:gap-8 md:px-7 md:py-6"
     >
