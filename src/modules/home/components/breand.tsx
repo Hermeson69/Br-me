@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { gsap, SplitText, useGSAP } from "@/shared/utils/useLenis";
+import RollText from "@/shared/components/ui/rollText";
 import breand from "@/assets/imgs/inter_2.webp";
 import cherries from "@/assets/imgs/florada/brume-botanica-carregado.webp";
 import blossom from "@/assets/imgs/florada/brume-botanica-florada.webp";
@@ -121,8 +122,8 @@ export const Breand = () => {
                 out alike. Each one finds its own form in the harvest, the roast
                 and the hands behind the counter that day.
               </p>
-              <button className="cursor-pointer transition-colors duration-300 border border-primary bg-primary focus-visible:bg-on-primary focus-visible:text-primary mt-8 text-on-primary w-70 max-w-full rounded-3xl p-3 text-[clamp(1rem,2vw,1.25rem)] leading-[1.5] tracking-[-0.02em] font-BrumeGrotesk-Medium">
-                Learn more about our coffee
+              <button className="group cursor-pointer transition-colors duration-300 border border-primary bg-primary focus-visible:bg-on-primary focus-visible:text-primary mt-8 text-on-primary w-70 max-w-full rounded-3xl p-3 text-[clamp(1rem,2vw,1.25rem)] leading-[1.5] tracking-[-0.02em] font-BrumeGrotesk-Medium">
+                <RollText>Learn more about our coffee</RollText>
               </button>
             </div>
           </div>
