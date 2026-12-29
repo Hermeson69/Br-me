@@ -83,7 +83,7 @@ const Footer = () => {
         <img
           src={lineArt}
           alt="Uma linha vira horizonte, o sol cai nela e a transforma em xícara de café"
-          width={800}
+          width={700}
           height={480}
           loading="lazy"
           className="h-auto w-full"
