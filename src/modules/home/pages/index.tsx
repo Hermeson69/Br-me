@@ -26,7 +26,6 @@ const Home = () => {
       <Placeholder id="colecao" title="Coleção" />
       <Placeholder id="criacao" title="Criação" />
       <Placeholder id="galeria" title="Galeria" />
-      <Placeholder id="lista" title="Lista" />
     </Layout>
   );
 };
