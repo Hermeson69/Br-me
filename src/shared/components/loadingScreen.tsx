@@ -36,7 +36,7 @@ const LoadingScreen = () => {
         gsap
           .timeline({ delay: Math.max(0, intro.duration() - intro.time()) })
           .to("[data-bar]", { scaleX: 1, duration: 0.6, ease: "power2.inOut", overwrite: true })
-          .to("[data-name]", { yPercent: -110, duration: 0.6, ease: "power4.in" })
+          .to("[data-name]", { yPercent: 110, duration: 0.6, ease: "power4.in" })
           .to("[data-track]", { autoAlpha: 0, duration: 0.3 }, "<0.3")
           .to(
             scope.current,
@@ -79,16 +79,14 @@ const LoadingScreen = () => {
       data-overlay
       role="status"
       aria-label="Loading"
-      className="fixed inset-0 z-[100] grid place-items-center bg-curtain text-foreground"
+      className="fixed inset-0 z-[100] overflow-hidden bg-curtain text-foreground"
     >
-      <div className="w-[min(70vw,36rem)]">
-        <div data-track className="h-0.5 overflow-hidden bg-foreground/20">
-          <div data-bar className="h-full origin-left bg-foreground" />
-        </div>
-        <div className="mt-6 overflow-hidden">
-          <div data-name>
-            <Logo className="w-full" />
-          </div>
+      <div data-track className="absolute inset-x-0 top-0 h-1 bg-foreground/20">
+        <div data-bar className="h-full origin-left bg-foreground" />
+      </div>
+      <div className="absolute inset-x-5 bottom-0 translate-y-1/5 md:inset-x-7">
+        <div data-name>
+          <Logo className="w-full" />
         </div>
       </div>
     </div>
