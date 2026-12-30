@@ -6,7 +6,7 @@ export const withLimit = (promise: Promise<unknown>, ms: number) =>
 const pageMounted = () =>
   new Promise<void>((resolve) => {
     const check = () =>
-      document.getElementById("conteudo") ? resolve() : requestAnimationFrame(check);
+      document.getElementById("content") ? resolve() : requestAnimationFrame(check);
     check();
   });
 
@@ -21,7 +21,7 @@ const imageLoaded = (img: HTMLImageElement) =>
 export async function pageReady(onProgress?: (ratio: number) => void) {
   await pageMounted();
   const images = [
-    ...document.querySelectorAll<HTMLImageElement>("#conteudo img:not([loading=lazy])"),
+    ...document.querySelectorAll<HTMLImageElement>("#content img:not([loading=lazy])"),
   ];
   const tasks = [document.fonts.ready, ...images.map(imageLoaded)];
   let done = 0;

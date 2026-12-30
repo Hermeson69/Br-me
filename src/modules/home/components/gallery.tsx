@@ -15,7 +15,7 @@ const PHOTOS: PhotoProps[] = [
     src: windowSeat,
     srcSet: `${windowSeat} 1000w, ${windowSeatLarge} 2560w`,
     sizes: "(min-width: 48rem) 58vw, 100vw",
-    alt: "Balcão de madeira junto à janela, com luz entrando pelas persianas",
+    alt: "Wooden counter by the window, with light coming through the blinds",
     caption: "The window",
     hoverCaption: "Best seat in the house",
     height: 665,
@@ -26,7 +26,7 @@ const PHOTOS: PhotoProps[] = [
     src: cup,
     srcSet: `${cup} 1000w, ${cupLarge} 1800w`,
     sizes: "(min-width: 48rem) 25vw, 66vw",
-    alt: "Cappuccino em xícara branca sobre o balcão de madeira",
+    alt: "Cappuccino in a white cup on the wooden counter",
     caption: "The cup",
     hoverCaption: "Still warm",
     height: 1501,
@@ -37,7 +37,7 @@ const PHOTOS: PhotoProps[] = [
 
 export const Gallery = () => (
   <section
-    id="galeria"
+    id="gallery"
     data-theme="light"
     className="overflow-x-clip bg-background px-5 pt-16 text-foreground md:px-7 md:pt-24"
   >

@@ -11,7 +11,7 @@ const Home = () => {
     <Layout>
       <h1 className="sr-only">Brûme</h1>
       <Hero />
-      <StackSection id="marca" className=" pt-28 md:px-7">
+      <StackSection id="brand" className=" pt-28 md:px-7">
         <Breand />
       </StackSection>
       <Collection />

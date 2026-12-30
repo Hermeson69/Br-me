@@ -65,7 +65,7 @@ export const Process = () => {
   return (
     <section
       ref={sectionRef}
-      id="criacao"
+      id="creation"
       data-theme="light"
       className="relative bg-background px-5 pt-16 pb-64 font-BrumeGrotesk-Medium text-foreground md:px-7 md:pt-24 md:pb-96"
     >
@@ -135,7 +135,7 @@ export const Process = () => {
             </p>
           </div>
 
-          <a href="/#galeria" className="btn group mt-10 text-sm uppercase md:mt-14">
+          <a href="/#gallery" className="btn group mt-10 text-sm uppercase md:mt-14">
             <RollText>Get to know our process</RollText>
           </a>
         </div>

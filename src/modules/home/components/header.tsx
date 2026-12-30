@@ -53,7 +53,7 @@ const Header = () => {
         <Logo className="w-20 md:w-24" />
       </Link>
 
-      <nav aria-label="Principal" className="hidden md:block">
+      <nav aria-label="Main" className="hidden md:block">
         <ul className="pointer-events-auto flex w-fit items-center gap-1 font-display font-medium">
           {NAV_ITEMS.map((item) => (
             <li key={item.href}>
@@ -81,7 +81,7 @@ const Header = () => {
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          aria-label="Abrir menu"
+          aria-label="Open navigation"
           aria-haspopup="dialog"
           className="-mr-2.5 grid size-11 cursor-pointer place-items-center"
         >

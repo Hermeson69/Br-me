@@ -15,13 +15,13 @@ const Layout = ({ children }: Props) => {
   return (
     <>
       <a
-        href="#conteudo"
+        href="#content"
         className="fixed top-3 left-3 z-[60] -translate-y-20 bg-foreground px-4 py-3 font-semibold text-background focus:translate-y-0"
       >
-        Pular para o conteúdo
+        Skip to content
       </a>
       <Header />
-      <main id="conteudo" tabIndex={-1} className="w-full overflow-x-clip outline-none">
+      <main id="content" tabIndex={-1} className="w-full overflow-x-clip outline-none">
         {children}
       </main>
       <Footer />

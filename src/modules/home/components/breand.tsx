@@ -108,7 +108,7 @@ export const Breand = () => {
 
         <div className="flex flex-1 justify-center items-center w-full pt-12 md:pt-16">
           <div className="flex flex-col w-full items-center justify-center space-y-8">
-            <img className="aspect-6/5 w-full max-w-120 object-cover" src={breand} alt="Make more" />
+            <img className="aspect-6/5 w-full max-w-120 object-cover" src={breand} alt="Brûme interior, with a long counter, stools and filament lamps" />
             <div className="flex flex-col space-y-3 w-full max-w-120">
               <p data-lines className="font-BrumeGrotesk-Medium text-start text-[clamp(1rem,2vw,1.25rem)] leading-[1.5] tracking-[-0.02em] text-foreground">
                 We follow the coffee from the start, talking plainly and tasting

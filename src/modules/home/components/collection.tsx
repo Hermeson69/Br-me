@@ -14,7 +14,7 @@ const PHOTOS: PhotoProps[] = [
     src: espresso,
     srcSet: `${espresso} 1000w, ${espressoLarge} 2400w`,
     sizes: "(min-width: 48rem) 58vw, 100vw",
-    alt: "Espresso em xícara preta sobre mesa de madeira",
+    alt: "Espresso in a black cup on a wooden table",
     caption: "Espresso",
     hoverCaption: "Short and intense",
     height: 667,
@@ -23,7 +23,7 @@ const PHOTOS: PhotoProps[] = [
   },
   {
     src: counter,
-    alt: "Banquetas alinhadas ao longo do balcão",
+    alt: "Stools lined up along the counter",
     caption: "The counter",
     hoverCaption: "Pull up a stool",
     height: 1250,
@@ -34,7 +34,7 @@ const PHOTOS: PhotoProps[] = [
     src: lamps,
     srcSet: `${lamps} 1000w, ${lampsLarge} 1600w`,
     sizes: "(min-width: 48rem) 33vw, 50vw",
-    alt: "Lâmpadas de filamento suspensas sobre o salão",
+    alt: "Filament lamps hanging over the room",
     caption: "The lights",
     hoverCaption: "Low and warm",
     height: 1250,
@@ -43,7 +43,7 @@ const PHOTOS: PhotoProps[] = [
   },
   {
     src: sign,
-    alt: "Letreiro da Brûme na fachada",
+    alt: "Brûme sign on the storefront",
     caption: "The sign",
     hoverCaption: "Look up, you're here",
     height: 563,
@@ -52,7 +52,7 @@ const PHOTOS: PhotoProps[] = [
   },
   {
     src: stools,
-    alt: "Três banquetas de madeira diante do balcão escuro",
+    alt: "Three wooden stools in front of the dark counter",
     caption: "The stools",
     hoverCaption: "Stay a little longer",
     height: 562,
@@ -61,7 +61,7 @@ const PHOTOS: PhotoProps[] = [
   },
   {
     src: tables,
-    alt: "Mesas de madeira na calçada da Brûme",
+    alt: "Wooden tables on the sidewalk outside Brûme",
     caption: "The sidewalk",
     hoverCaption: "Coffee in the open air",
     height: 563,
@@ -72,7 +72,7 @@ const PHOTOS: PhotoProps[] = [
 
 export const Collection = () => (
   <section
-    id="colecao"
+    id="collection"
     data-theme="light"
     className="overflow-x-clip bg-background px-5 pt-28 pb-28 text-foreground md:px-7 md:pt-40 md:pb-48"
   >

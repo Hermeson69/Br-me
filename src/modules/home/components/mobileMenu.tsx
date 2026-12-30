@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { X } from "lucide-react";
 import Logo from "@/shared/components/logo";
 import CtaLink from "@/shared/components/ui/ctaLink";
-import { EMAIL, EXTERNAL_LINKS, NAV_ITEMS, WAITLIST } from "@/shared/data/site";
+import { LEGAL_LINKS, MENU_LINK, NAV_ITEMS } from "@/shared/data/site";
 import { getLenis, gsap, useGSAP } from "@/shared/utils/useLenis";
 
 /** Menu em tela cheia. O <dialog> nativo já cuida do foco e da tecla Esc. */
@@ -48,7 +48,7 @@ const MobileMenu = ({ onClosed }: { onClosed: () => void }) => {
     <dialog
       ref={dialogRef}
       data-theme="dark"
-      aria-label="Menu"
+      aria-label="Navigation"
       onCancel={(event) => {
         event.preventDefault();
         close();
@@ -62,7 +62,7 @@ const MobileMenu = ({ onClosed }: { onClosed: () => void }) => {
           <button
             type="button"
             onClick={close}
-            aria-label="Fechar menu"
+            aria-label="Close navigation"
             className="-mr-2.5 grid size-11 cursor-pointer place-items-center"
           >
             <X size={26} strokeWidth={1.5} />
@@ -84,21 +84,14 @@ const MobileMenu = ({ onClosed }: { onClosed: () => void }) => {
         </ul>
 
         <div data-menu-item>
-          <CtaLink href={WAITLIST.href} onClick={close}>
-            {WAITLIST.label}
+          <CtaLink href={MENU_LINK.href} onClick={close}>
+            See the menu
           </CtaLink>
           <ul className="mt-8 flex flex-wrap gap-x-6 text-sm text-muted">
-            <li>
-              <a href={`mailto:${EMAIL}`} onClick={close} className="block py-2">
-                {EMAIL}
-              </a>
-            </li>
-            {EXTERNAL_LINKS.map((link) => (
+            {LEGAL_LINKS.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
-                  target="_blank"
-                  rel="noreferrer"
                   onClick={close}
                   className="block py-2"
                 >

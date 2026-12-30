@@ -114,7 +114,7 @@ const Hero = () => {
         </p>
 
         <a
-          href="/#galeria"
+          href="/#gallery"
           onPointerEnter={(event) => hover(event, true)}
           onPointerLeave={(event) => hover(event, false)}
           onFocus={showOnKeyboardFocus}

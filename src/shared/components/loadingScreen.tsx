@@ -78,7 +78,7 @@ const LoadingScreen = () => {
       ref={scope}
       data-overlay
       role="status"
-      aria-label="Carregando"
+      aria-label="Loading"
       className="fixed inset-0 z-[100] grid place-items-center bg-curtain text-foreground"
     >
       <div className="w-[min(70vw,36rem)]">
