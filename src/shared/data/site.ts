@@ -2,6 +2,7 @@ export type NavItem = { label: string; href: string };
 
 // Com a barra na frente, os links também funcionam a partir da página 404.
 export const NAV_ITEMS: NavItem[] = [
+  { label: "Home", href: "/#top" },
   { label: "The Brand", href: "/#marca" },
   { label: "Collection", href: "/#colecao" },
   { label: "Creation", href: "/#criacao" },

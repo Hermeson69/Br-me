@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Menu } from "lucide-react";
 import { Link } from "react-router-dom";
 import Logo from "@/shared/components/logo";
+import RollText from "@/shared/components/ui/rollText";
 import { NAV_ITEMS } from "@/shared/data/site";
 import { useBackdropTheme } from "@/shared/utils/useBackdropTheme";
 import { getLenis, gsap } from "@/shared/utils/useLenis";
@@ -39,7 +40,7 @@ const Header = () => {
     <header
       ref={navContainerRef}
       data-theme={theme}
-      className="pointer-events-none fixed inset-x-0 top-0 z-50 grid grid-cols-[1fr_auto] items-center text-foreground transition-colors duration-300 px-5 py-5 md:grid-cols-[34%_1fr] md:gap-8 md:px-7 md:py-6"
+      className="pointer-events-none fixed inset-x-0 top-0 z-50 grid grid-cols-[1fr_auto_auto] items-center gap-3 text-foreground transition-colors duration-300 px-5 py-5 md:grid-cols-[auto_1fr_auto] md:gap-8 lg:grid-cols-[34%_1fr_auto] md:px-7 md:py-6"
     >
       <Link
         to="/"
@@ -67,6 +68,14 @@ const Header = () => {
           ))}
         </ul>
       </nav>
+
+      <Link
+        to="/menu"
+        onClick={() => getLenis()?.scrollTo(0)}
+        className="btn group pointer-events-auto min-h-10 px-5 text-sm uppercase"
+      >
+        <RollText>Menu</RollText>
+      </Link>
 
       <div className="pointer-events-auto md:hidden">
         <button
