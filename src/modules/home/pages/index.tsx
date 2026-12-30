@@ -3,19 +3,8 @@ import Hero from "@/modules/home/components/hero";
 import StackSection from "@/shared/components/stackSection";
 import { Breand } from "../components/breand";
 import { Collection } from "../components/collection";
+import { Gallery } from "../components/gallery";
 import { Process } from "../components/process";
-
-type PlaceholderProps = { id: string; title: string };
-
-const Placeholder = ({ id, title }: PlaceholderProps) => (
-  <section
-    id={id}
-    data-theme="light"
-    className="flex min-h-dvh items-end bg-background px-5 pb-10 text-foreground md:px-7"
-  >
-    <h2 className="text-hero">{title}</h2>
-  </section>
-);
 
 const Home = () => {
   return (
@@ -27,7 +16,7 @@ const Home = () => {
       </StackSection>
       <Collection />
       <Process />
-      <Placeholder id="galeria" title="Galeria" />
+      <Gallery />
     </Layout>
   );
 };

@@ -38,7 +38,7 @@ const BranchFan = ({
         .timeline({
           defaults: { ease: "none" },
           scrollTrigger: {
-            trigger: fanRef.current!.closest("section"),
+            trigger: fanRef.current!.parentElement,
             start: "top bottom",
             end: "bottom top",
             scrub: true,
