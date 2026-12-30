@@ -1,37 +1,36 @@
-import counter from "@/assets/imgs/galery/brume-balcao-1000.webp";
-import stools from "@/assets/imgs/galery/brume-banquetas-1000.webp";
-import bench from "@/assets/imgs/galery/brume-bench.webp";
-import windowSeat from "@/assets/imgs/galery/brume-coffee-mug-1000.webp";
-import espresso from "@/assets/imgs/galery/brume-espresso-1000.webp";
-import blackCoffee from "@/assets/imgs/galery/brume-goat.webp";
-import tables from "@/assets/imgs/galery/brume-mesas-1000.webp";
-import cup from "@/assets/imgs/galery/brume-window-1000.webp";
+import pourOver from "@/assets/imgs/galery/brume-goat.webp";
+import cheeseBread from "@/assets/imgs/menu/also.webp";
+import bananaBread from "@/assets/imgs/menu/banana-bread.webp";
+import croissant from "@/assets/imgs/menu/breand.webp";
+import cortado from "@/assets/imgs/menu/cappucino-2.webp";
+import cappuccino from "@/assets/imgs/menu/cappucino-3.webp";
+import espresso from "@/assets/imgs/menu/cappucino.webp";
+import coldBrew from "@/assets/imgs/menu/drink.webp";
 
 export type MenuItem = { name: string; note: string; price: string; image: string };
 
-// Provisório: trocar as fotos.
 export const MENU_GROUPS: { title: string; items: MenuItem[] }[] = [
   {
     title: "Espresso",
     items: [
       { name: "Espresso", note: "Short, dense, cherry finish", price: "R$ 8", image: espresso },
-      { name: "Cortado", note: "Equal parts coffee and warm milk", price: "R$ 12", image: windowSeat },
-      { name: "Cappuccino", note: "Silky foam, a touch of cocoa", price: "R$ 14", image: cup },
+      { name: "Cortado", note: "Equal parts coffee and warm milk", price: "R$ 12", image: cortado },
+      { name: "Cappuccino", note: "Silky foam, a touch of cocoa", price: "R$ 14", image: cappuccino },
     ],
   },
   {
     title: "Slow coffee",
     items: [
-      { name: "Pour over", note: "Bean of the week, brewed by the cup", price: "R$ 16", image: blackCoffee },
-      { name: "Cold brew", note: "Steeped overnight, served over ice", price: "R$ 15", image: counter },
+      { name: "Pour over", note: "Bean of the week, brewed by the cup", price: "R$ 16", image: pourOver },
+      { name: "Cold brew", note: "Steeped overnight, served over ice", price: "R$ 15", image: coldBrew },
     ],
   },
   {
     title: "From the oven",
     items: [
-      { name: "Croissant", note: "Butter, patience, many layers", price: "R$ 13", image: bench },
-      { name: "Banana bread", note: "Toasted, with salted butter", price: "R$ 14", image: tables },
-      { name: "Cheese bread", note: "Warm from the oven, three to a plate", price: "R$ 10", image: stools },
+      { name: "Croissant", note: "Butter, patience, many layers", price: "R$ 13", image: croissant },
+      { name: "Banana bread", note: "Toasted, with salted butter", price: "R$ 14", image: bananaBread },
+      { name: "Cheese bread", note: "Warm from the oven, served by the bowl", price: "R$ 10", image: cheeseBread },
     ],
   },
 ];

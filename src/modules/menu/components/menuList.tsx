@@ -118,7 +118,7 @@ const MenuList = () => {
       </div>
 
       <div ref={trackRef} aria-hidden="true" className="pointer-events-none">
-        <div ref={cardRef} className="relative aspect-4/5 overflow-hidden bg-surface">
+        <div ref={cardRef} className="relative aspect-square overflow-hidden bg-surface">
           {ITEMS.map(({ name, image }, index) => (
             <div
               key={name}
