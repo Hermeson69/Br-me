@@ -48,9 +48,11 @@ const Footer = () => {
 
       <div className="flex flex-col gap-14">
         <div>
-          <Label>A Marca</Label>
+          <Label>The Brand</Label>
           <p className="mt-4 max-w-[36ch] leading-snug font-medium">
-            Texto sobre a marca.
+            Brûme takes its name from the French word for mist: the one over the
+            coffee hills at dawn, and the one that rises from your cup. Good
+            beans, a warm room and no rush to leave.
           </p>
         </div>
 
