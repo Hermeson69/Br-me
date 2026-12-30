@@ -78,7 +78,7 @@ const Hero = () => {
       <img
         data-facade
         src={facade}
-        alt="Fachada da Brûme, com mesas de madeira na calçada"
+        alt="Brûme storefront, with wooden tables on the sidewalk"
         width={2560}
         height={1440}
         fetchPriority="high"
@@ -99,13 +99,13 @@ const Hero = () => {
         className="absolute inset-0 bg-linear-to-t from-black/75 via-black/35 to-black/45"
       />
       <div className="font-display font-semibold">
-        <p className="absolute top-[36%] left-5 md:top-[43%] md:left-7">(Café)</p>
+        <p className="absolute top-[36%] left-5 md:top-[43%] md:left-7">(Coffee)</p>
 
         <p
           aria-hidden="true"
           className="absolute top-[45%] left-[34%] h-[1.5em] overflow-hidden leading-[1.5] md:top-[61%] md:left-[23%]"
         >
-          <span data-swap className="block">Fachada</span>
+          <span data-swap className="block">Facade</span>
           <span data-swap className="block">Interior</span>
         </p>
 
@@ -123,7 +123,7 @@ const Hero = () => {
           className="absolute top-[56%] right-5 flex items-center gap-3 py-3 md:top-[68%] md:right-[9%]"
         >
           <span className="relative">
-            Ver por dentro
+            Step inside
             <span
               aria-hidden="true"
               className="absolute inset-x-0 -bottom-0.5 h-0.5 overflow-hidden"
@@ -139,9 +139,9 @@ const Hero = () => {
       <div className="absolute inset-x-5 bottom-8 flex items-end justify-between gap-8 md:inset-x-7">
         {/* Provisório: trocar pela frase final da marca. */}
         <p className="max-w-[22ch] font-display text-[clamp(1.75rem,3vw,2.75rem)] leading-[1.15] font-medium tracking-[-0.03em] text-balance">
-          Um café para chegar sem pressa e ficar mais um pouco
+          A café to arrive unhurried and stay a little longer
         </p>
-        <p className="hidden shrink-0 text-sm font-semibold md:block">(Role para baixo)</p>
+        <p className="hidden shrink-0 text-sm font-semibold md:block">(Scroll down)</p>
       </div>
     </section>
   );
