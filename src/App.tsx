@@ -2,11 +2,12 @@ import { Suspense, lazy } from "react";
 import { Route, Routes } from "react-router-dom";
 import LoadingScreen from "@/shared/components/loadingScreen";
 import RouteTransition from "@/shared/components/routeTransition";
-import { HOME, NOT_FOUND } from "@/shared/data/routes";
+import { HOME, MENU, NOT_FOUND } from "@/shared/data/routes";
 import ThemeProvider from "@/shared/providers/themeProvider";
 import { useLenis } from "@/shared/utils/useLenis";
 
 const Home = lazy(HOME.load);
+const Menu = lazy(MENU.load);
 const NotFound = lazy(NOT_FOUND.load);
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/menu" element={<Menu />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
