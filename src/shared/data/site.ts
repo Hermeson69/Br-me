@@ -2,13 +2,13 @@ export type NavItem = { label: string; href: string };
 
 // Com a barra na frente, os links também funcionam a partir da página 404.
 export const NAV_ITEMS: NavItem[] = [
-  { label: "A Marca", href: "/#marca" },
-  { label: "Coleção", href: "/#colecao" },
-  { label: "Criação", href: "/#criacao" },
-  { label: "Galeria", href: "/#galeria" },
+  { label: "The Brand", href: "/#marca" },
+  { label: "Collection", href: "/#colecao" },
+  { label: "Creation", href: "/#criacao" },
+  { label: "Gallery", href: "/#galeria" },
 ];
 
-export const WAITLIST: NavItem = { label: "Entrar na lista", href: "/#lista" };
+export const WAITLIST: NavItem = { label: "Join the list", href: "/#lista" };
 
 // Provisório: trocar pelos contatos reais da Brûme.
 export const EMAIL = "contato@example.com";
