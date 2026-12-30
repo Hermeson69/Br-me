@@ -5,6 +5,7 @@ import { CustomEase, gsap, SplitText, useGSAP } from "@/shared/utils/useLenis";
 import leaves from "@/assets/imgs/florada/brume-botanica-folhas.webp";
 import coffeeTree from "@/assets/imgs/florada/brume-botanica-pe.webp";
 import yellowCherries from "@/assets/imgs/florada/brune-botanica-carregada-2.webp";
+import { SectionLabel } from "@/shared/components/sectionLabel";
 
 const STAGES = ["Planting", "Flowering", "Harvest", "Drying", "Roasting", "Brewing"];
 
@@ -40,7 +41,6 @@ export const Process = () => {
           .timeline({
             scrollTrigger: { trigger: "[data-frame]", start: "center 90%", once: true },
           })
-          .from("[data-label]", { yPercent: 110, duration: 0.9, ease: "power4.out" }, 0)
           .fromTo(
             "[data-frame]",
             { clipPath: "inset(50% 50% 50% 50%)", scale: 0.96 },
@@ -88,11 +88,7 @@ export const Process = () => {
       />
       <div className="grid grid-cols-1 gap-x-10 gap-y-16 lg:grid-cols-12">
         <div className="w-full max-w-md lg:col-span-5">
-          <h2 className="overflow-hidden font-BrumeGrotesk-Medium text-sm leading-[1.5] font-normal tracking-[-0.02em] uppercase">
-            <span data-label className="block">
-              (Our process)
-            </span>
-          </h2>
+          <SectionLabel>Our process</SectionLabel>
 
           <div data-frame className="mt-3 aspect-square overflow-hidden bg-surface">
             <img
