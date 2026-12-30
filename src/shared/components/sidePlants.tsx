@@ -10,8 +10,8 @@ const PLANTS = [
   { src: cherry, width: 1500, height: 1395, place: "-right-3 bottom-[9%] -scale-x-100" },
 ];
 
-/** Ocupam a sobra entre a ficha (56rem) e a borda da tela; abaixo de xl não há espaço. */
-const MenuPlants = () => (
+/** Ocupam a sobra entre a coluna central (56rem) e a borda da tela; abaixo de xl não há espaço. */
+const SidePlants = () => (
   <div
     aria-hidden="true"
     className="pointer-events-none absolute inset-0 hidden [--w:min((100vw-56rem)*0.41,22rem)] xl:block"
@@ -30,4 +30,4 @@ const MenuPlants = () => (
   </div>
 );
 
-export default MenuPlants;
+export default SidePlants;

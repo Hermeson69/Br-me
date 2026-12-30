@@ -9,7 +9,7 @@ import cup from "@/assets/imgs/galery/brume-window-1000.webp";
 
 export type MenuItem = { name: string; note: string; price: string; image: string };
 
-// Provisório: trocar itens, preços e fotos pelos reais.
+// Provisório: trocar as fotos.
 export const MENU_GROUPS: { title: string; items: MenuItem[] }[] = [
   {
     title: "Espresso",
