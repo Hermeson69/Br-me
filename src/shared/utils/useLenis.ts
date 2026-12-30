@@ -1,13 +1,14 @@
 import { useEffect } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import { CustomEase } from "gsap/CustomEase";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 
 // Registro único: importe gsap e os plugins daqui, sem registrar de novo.
-gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
+gsap.registerPlugin(useGSAP, CustomEase, ScrollTrigger, SplitText);
 
 let lenis: Lenis | null = null;
 
@@ -49,4 +50,4 @@ export function useLenis() {
   }, []);
 }
 
-export { gsap, ScrollTrigger, SplitText, useGSAP };
+export { CustomEase, gsap, ScrollTrigger, SplitText, useGSAP };
